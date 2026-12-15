@@ -1,5 +1,5 @@
 -r requirements.txt
-jupyterlab==4.6.7
+jupyterlab==4.7.0
 {%- if cookiecutter.writing_docs == "yes" %}
 mkdocs-glightbox==0.5.3
 mkdocs-material==9.8.2
