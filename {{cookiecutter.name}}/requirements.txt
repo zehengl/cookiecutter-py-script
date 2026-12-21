@@ -1,7 +1,7 @@
 {%- if cookiecutter.running_eda == "yes" -%}
 pandas==3.1.2
 seaborn==0.13.2
-tqdm==4.70.1
+tqdm==4.70.2
 {%- endif %}
 {% if cookiecutter.using_dotenv == "yes" -%}
 python-dotenv==1.2.4
